@@ -7999,3 +7999,5 @@ date,url,status,sha256,size_bytes
 2026-11-24,https://www.nseindia.com/api/corporate-announcements?index=equities&from_date=24-11-2026&to_date=24-11-2026,200,d7bff38c419386516229f43816482c7e2bd564e660347c6dcb9e53ae50844b53,393702
 2026-11-25,https://www.nseindia.com/api/corporate-announcements?index=equities&from_date=25-11-2026&to_date=25-11-2026,200,26e3d0765cc9f0dec102360f03bd9151e97595be23cf956bcbed5cd8d08ffc81,584071
 2026-11-26,https://www.nseindia.com/api/corporate-announcements?index=equities&from_date=26-11-2026&to_date=26-11-2026,200,038c8173d2fae4eb6d8e353190637a9574283ea1b4924da376e7652ce4cb44e0,545302
+2026-11-27,https://www.nseindia.com/api/corporate-announcements?index=equities&from_date=27-11-2026&to_date=27-11-2026,200,2cd8e09138ee55589c4257c10970f4deeea6734467a3027c076d46f8341c303b,607295
+2026-11-28,https://www.nseindia.com/api/corporate-announcements?index=equities&from_date=28-11-2026&to_date=28-11-2026,200,21e38eb418e542667b9503226ecc5db8e495cb635f50042e3321aaa696b075e4,231751
