@@ -7999,3 +7999,5 @@ date,url,status,sha256,size_bytes
 2026-11-24,https://www.nseindia.com/api/corporate-board-meetings?index=equities&from_date=24-11-2026&to_date=24-11-2026,200,60ee4a3795fa8e0045c53485d95b0765c255bb382bff45c7b91b90dc4cac0661,9523
 2026-11-25,https://www.nseindia.com/api/corporate-board-meetings?index=equities&from_date=25-11-2026&to_date=25-11-2026,200,0a000fedf59c167de4af69b9c6bc17d2320ddcdea31ca9ae0bce8158e3c91ba8,8349
 2026-11-26,https://www.nseindia.com/api/corporate-board-meetings?index=equities&from_date=26-11-2026&to_date=26-11-2026,200,208f45ca6619d49664857f69111b1117b8b36e60bedd4a9956c1de2dbff0f476,11063
+2026-11-27,https://www.nseindia.com/api/corporate-board-meetings?index=equities&from_date=27-11-2026&to_date=27-11-2026,200,bce6da585d6900f5b9844aa7a7b1e6381a5515c8b62151e0774400e9b40b8b4e,10064
+2026-11-28,https://www.nseindia.com/api/corporate-board-meetings?index=equities&from_date=28-11-2026&to_date=28-11-2026,200,1227b2510c799d2bc621639bae198ccba15b32c3efe7a94cfbbc4008f2366bcd,6164
