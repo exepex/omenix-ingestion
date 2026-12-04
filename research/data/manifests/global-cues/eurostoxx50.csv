@@ -121,3 +121,4 @@ fetched_at,path,url,form,sha256,size_bytes
 2026-12-03T16:10:10.024176+05:30,stoxx/indices/sx5e-3m/2026/12/03/161010_h_3msx5e.txt,https://www.stoxx.com/document/Indices/Current/HistoricalData/h_3msx5e.txt,,f59458c83739429a1526c5b5217237d4c12b7039c2017988974d465caa37223b,1649
 2026-12-04T03:04:33.471227+05:30,stoxx/indices/sx5e-3m/2026/12/04/030433_h_3msx5e.txt,https://www.stoxx.com/document/Indices/Current/HistoricalData/h_3msx5e.txt,,4dbd24e19a97262a8d37c177e98162f878f37be97562c298b2280e61bddeb274,1649
 2026-12-04T03:38:47.683981+05:30,stoxx/indices/sx5e-3m/2026/12/04/033847_h_3msx5e.txt,https://www.stoxx.com/document/Indices/Current/HistoricalData/h_3msx5e.txt,,4dbd24e19a97262a8d37c177e98162f878f37be97562c298b2280e61bddeb274,1649
+2026-12-04T16:35:11.137541+05:30,stoxx/indices/sx5e-3m/2026/12/04/163511_h_3msx5e.txt,https://www.stoxx.com/document/Indices/Current/HistoricalData/h_3msx5e.txt,,4dbd24e19a97262a8d37c177e98162f878f37be97562c298b2280e61bddeb274,1649
