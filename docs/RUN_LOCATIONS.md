@@ -17,6 +17,7 @@ schedule: it is the manual stage-then-promote tool (`python -m fno stage` / `pro
 |---|---|---|
 | `circulars.yml` | NSE circulars | hourly 08:00-22:00 IST (paused 27 Oct 2026 for a few hours while its receipts were rebuilt from Drive; back on); NSE is asked about 14 days back, so one green run must happen by about 9 Nov or the oldest circulars of the gap are lost |
 | `data-checks.yml` | the data checks and `data-cache sync` | 09:41 IST |
+| `equity-files.yml` | `data-librarian` cm-bhavcopy and security-delivery, `data-revisions sweep` (SV1) | 20:56 and 07:56 IST |
 | `filings-archive.yml` | `filings probe`, `archive`, `day-lists` | every 6 hours |
 | `flow-history.yml` | `data-librarian` participant-volume and fii-stats, `data-revisions sweep` | 21:30 and 07:15 IST |
 | `flows-download.yml` | `data-snapshot fii-dii-cash-by-session`, `fpi-daily-by-session` | 21:10 IST |
