@@ -42,3 +42,5 @@ at,source,event,cool_down_seconds
 2026-12-04T08:01:25.029031+00:00,paced:www.nseindia.com,opened,900.0
 2026-12-04T11:02:09.684004+00:00,paced:cdn.cboe.com,half_open,86400.0
 2026-12-04T11:02:09.888589+00:00,paced:cdn.cboe.com,reopened,86400.0
+2026-12-04T13:48:55.175275+00:00,paced:www.nseindia.com,half_open,900.0
+2026-12-04T13:48:55.791653+00:00,paced:www.nseindia.com,closed,900.0
