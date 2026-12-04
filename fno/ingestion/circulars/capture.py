@@ -1,7 +1,8 @@
 """One pass over the circular feeds (story A20b). Every circular not seen before is listed in the run that first sees
-it, with its first-seen time and its file status (`saved`, `failed`, `not_kept` when not F&O-relevant). A failed file
-is retried by later runs for 3 days: a retry writes a new row for the same link, carrying the first row's first-seen
-time, with `saved` or, after 3 days, `abandoned`. The run's new rows form one part of `circulars/list` (O9)."""
+it, with its first-seen time and its file status (`saved`, `failed`, `not_kept` when neither F&O-relevant nor one of
+the other kept kinds, SV1's surveillance lists). A failed file is retried by later runs for 3 days: a retry writes a new
+row for the same link, carrying the first row's first-seen time and `fno_relevant`, with `saved` or, after 3 days,
+`abandoned`. The run's new rows form one part of `circulars/list` (O9)."""
 
 from __future__ import annotations
 
@@ -9,7 +10,17 @@ from collections.abc import Callable, Mapping, Sequence
 from datetime import UTC, date, datetime, timedelta
 
 from fno.ingestion.circulars.feeds import CircularFeed
-from fno.ingestion.circulars.model import ABANDONED, COLUMNS, FAILED, NOT_KEPT, SAVED, Circular, FeedFailed, Problem
+from fno.ingestion.circulars.model import (
+    ABANDONED,
+    COLUMNS,
+    FAILED,
+    NOT_KEPT,
+    SAVED,
+    YES,
+    Circular,
+    FeedFailed,
+    Problem,
+)
 from fno.ingestion.storage.data_store import DataStore
 from fno.ingestion.storage.part_table import PartTable
 from fno.shared.models import now_utc
@@ -46,9 +57,11 @@ def latest_rows(rows: Sequence[dict]) -> dict[str, tuple[str, dict]]:
 class CircularCapture:
     def __init__(self, feeds: Mapping[str, CircularFeed], freshness: Mapping[str, Freshness],
                  relevant: Callable[[Circular], bool], store: DataStore,
-                 clock: Callable[[], datetime] = lambda: now_utc(), out=print):  # fmt: skip
+                 clock: Callable[[], datetime] = lambda: now_utc(), out=print,
+                 also_keep: Callable[[Circular], bool] = lambda _: False):  # fmt: skip
+        """`relevant`: the `fno_relevant` column, and a kept file; `also_keep`: files kept though not relevant (SV1)."""
         self.feeds, self.freshness, self.relevant, self.store = feeds, freshness, relevant, store
-        self.clock, self.out = clock, out
+        self.clock, self.out, self.also_keep = clock, out, also_keep
         self.table = PartTable(store, LIST_TABLE, COLUMNS)
 
     def run(self, today: date, rows: Sequence[dict]) -> list[Problem]:
@@ -83,7 +96,8 @@ class CircularCapture:
 
     def _first_row(self, feed: CircularFeed, circular: Circular, first_seen_at: str, problems: list[Problem]) -> dict:
         relevant = self.relevant(circular)
-        status = self._save(feed, circular, problems) if relevant else NOT_KEPT
+        kept = relevant or self.also_keep(circular)
+        status = self._save(feed, circular, problems) if kept else NOT_KEPT
         return circular.row(relevant, first_seen_at, status)
 
     def _save(self, feed: CircularFeed, circular: Circular, problems: list[Problem]) -> str:
@@ -115,7 +129,7 @@ class CircularCapture:
             problems += tried
             counts[status] += 1
             if status != FAILED:  # a row only when the status changes
-                rows.append(circular.row(True, first_seen_at, status))
+                rows.append(circular.row(row["fno_relevant"] == YES, first_seen_at, status))
         if any(counts.values()):
             self.out(RETRY_LINE.format(saved=counts[SAVED], abandoned=counts[ABANDONED], failing=counts[FAILED]))
         return rows
