@@ -1,1 +1,2 @@
-usdinr_rbi
+nasdaq100
+vix_us
