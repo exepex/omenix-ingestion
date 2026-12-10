@@ -52,3 +52,5 @@ at,source,event,cool_down_seconds
 2026-12-08T07:39:55.985898+00:00,paced:cdn.cboe.com,reopened,86400.0
 2026-12-09T07:41:01.503630+00:00,paced:cdn.cboe.com,half_open,86400.0
 2026-12-09T07:41:01.586748+00:00,paced:cdn.cboe.com,reopened,86400.0
+2026-12-10T10:22:33.266426+00:00,paced:cdn.cboe.com,half_open,86400.0
+2026-12-10T10:22:33.393067+00:00,paced:cdn.cboe.com,reopened,86400.0
