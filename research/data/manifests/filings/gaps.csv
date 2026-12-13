@@ -18,10 +18,6 @@ symbol,kind,reason
 360ONE,shareholding-xbrl,NSE's link for the 2026-06-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1702896_28072026031627_WEB.xml
 360ONE,shareholding-xbrl,NSE's link for the 2026-09-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1751875_03112026050144_WEB.xml
 360ONE,shareholding-xbrl,NSE's link for the 2026-10-22 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1751872_03112026045810_WEB.xml
-AADHARHFC,results-xbrl,NSE's link for the 2025-09-30 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NBFC_INDAS_1568327_07112025062439_WEB.xml
-AADHARHFC,results-xbrl,NSE's link for the 2025-09-30 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NBFC_INDAS_1568340_07112025062842_WEB.xml
-AADHARHFC,results-xbrl,NSE's link for the 2025-09-30 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NBFC_INDAS_1568346_07112025062930_WEB.xml
-AADHARHFC,results-xbrl,NSE's link for the 2025-09-30 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NBFC_INDAS_1568357_07112025063226_WEB.xml
 AADHARHFC,results-xbrl,NSE's link for the 2025-12-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NBFC_INDAS_1615292_30012026083108_WEB.xml
 AADHARHFC,results-xbrl,NSE's link for the 2025-12-31 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NBFC_INDAS_1615293_30012026083115_WEB.xml
 AADHARHFC,results-xbrl,NSE's link for the 2026-03-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NBFC_INDAS_1663913_05052026101420_WEB.xml
@@ -72,8 +68,8 @@ ABB,shareholding-xbrl,NSE's link for the 2025-12-31 filing is outside its XBRL f
 ABB,shareholding-xbrl,NSE's link for the 2026-03-31 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1653405_17042026054202_WEB.xml
 ABB,shareholding-xbrl,NSE's link for the 2026-06-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1719755_01092026025725_WEB.xml
 ABB,shareholding-xbrl,NSE's link for the 2026-09-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1738844_15102026034007_WEB.xml
-ABBOTINDIA,results-xbrl,NSE lists no results-xbrl filing made public since 2025-11-07
-ABBOTINDIA,shareholding-xbrl,NSE lists no shareholding-xbrl filing made public since 2025-11-07
+ABBOTINDIA,results-xbrl,NSE lists no results-xbrl filing made public since 2025-11-08
+ABBOTINDIA,shareholding-xbrl,NSE lists no shareholding-xbrl filing made public since 2025-11-08
 ABCAPITAL,results-xbrl,NSE's link for the 2025-12-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NBFC_INDAS_1617383_03022026062443_WEB.xml
 ABCAPITAL,results-xbrl,NSE's link for the 2025-12-31 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NBFC_INDAS_1617460_03022026070640_WEB.xml
 ABCAPITAL,results-xbrl,NSE's link for the 2026-03-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NBFC_INDAS_1663409_04052026072406_WEB.xml
@@ -173,6 +169,7 @@ ACUTAAS,shareholding-xbrl,NSE's link for the 2025-12-31 filing is outside its XB
 ACUTAAS,shareholding-xbrl,NSE's link for the 2026-03-31 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1651856_16042026111620_WEB.xml
 ACUTAAS,shareholding-xbrl,NSE's link for the 2026-06-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1694480_16072026061619_WEB.xml
 ACUTAAS,shareholding-xbrl,NSE's link for the 2026-09-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1737056_13102026050306_WEB.xml
+ADANIENSOL,results-xbrl,NSE's link for the 2025-03-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1764879_11122026032223_WEB.xml
 ADANIENSOL,results-xbrl,NSE's link for the 2025-12-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1608579_22012026064116_WEB.xml
 ADANIENSOL,results-xbrl,NSE's link for the 2025-12-31 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1608578_22012026064111_WEB.xml
 ADANIENSOL,results-xbrl,NSE's link for the 2026-03-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1657886_23042026055249_WEB.xml
@@ -251,8 +248,6 @@ ADANIPOWER,shareholding-xbrl,NSE's link for the 2025-12-31 filing is outside its
 ADANIPOWER,shareholding-xbrl,NSE's link for the 2026-03-31 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1648849_10042026050852_WEB.xml
 ADANIPOWER,shareholding-xbrl,NSE's link for the 2026-06-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1688309_05072026044522_WEB.xml
 ADANIPOWER,shareholding-xbrl,NSE's link for the 2026-09-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1734827_09102026030625_WEB.xml
-AEGISLOG,results-xbrl,NSE's link for the 2025-09-30 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1568600_07112025083205_WEB.xml
-AEGISLOG,results-xbrl,NSE's link for the 2025-09-30 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1568603_07112025083250_WEB.xml
 AEGISLOG,results-xbrl,NSE's link for the 2025-12-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1614143_30012026124600_WEB.xml
 AEGISLOG,results-xbrl,NSE's link for the 2025-12-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1614145_30012026124710_WEB.xml
 AEGISLOG,results-xbrl,NSE's link for the 2025-12-31 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1614146_30012026124758_WEB.xml
@@ -296,7 +291,6 @@ AETHER,results-xbrl,NSE's link for the 2026-06-30 consolidated filing is outside
 AETHER,results-xbrl,NSE's link for the 2026-06-30 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1705882_31072026021107_WEB.xml
 AETHER,results-xbrl,NSE's link for the 2026-09-30 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1749690_30102026014219_WEB.xml
 AETHER,results-xbrl,NSE's link for the 2026-09-30 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1749689_30102026013956_WEB.xml
-AETHER,shareholding-xbrl,NSE's link for the 2025-09-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1568752_07112025113003_WEB.xml
 AETHER,shareholding-xbrl,NSE's link for the 2025-12-31 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1596042_07012026032841_WEB.xml
 AETHER,shareholding-xbrl,NSE's link for the 2026-03-31 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1649665_13042026020159_WEB.xml
 AETHER,shareholding-xbrl,NSE's link for the 2026-06-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1691554_13072026051246_WEB.xml
@@ -332,8 +326,6 @@ AFFLE,shareholding-xbrl,NSE's link for the 2026-06-30 filing is outside its XBRL
 AFFLE,shareholding-xbrl,NSE's link for the 2026-09-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1733379_06102026031849_WEB.xml
 AFFLE,shareholding-xbrl,NSE's link for the 2026-10-19 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1745817_26102026040302_WEB.xml
 AFFLE,shareholding-xbrl,NSE's link for the 2026-10-21 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1747485_28102026011120_WEB.xml
-AIAENG,results-xbrl,NSE's link for the 2025-09-30 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1567941_07112025043046_WEB.xml
-AIAENG,results-xbrl,NSE's link for the 2025-09-30 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1567938_07112025042959_WEB.xml
 AIAENG,results-xbrl,NSE's link for the 2025-12-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1615209_30012026074625_WEB.xml
 AIAENG,results-xbrl,NSE's link for the 2025-12-31 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1615208_30012026074618_WEB.xml
 AIAENG,results-xbrl,NSE's link for the 2026-03-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1673454_26052026074744_WEB.xml
@@ -556,8 +548,6 @@ APTUS,shareholding-xbrl,NSE's link for the 2025-12-31 filing is outside its XBRL
 APTUS,shareholding-xbrl,NSE's link for the 2026-03-31 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1648727_10042026035014_WEB.xml
 APTUS,shareholding-xbrl,NSE's link for the 2026-06-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1694282_16072026043848_WEB.xml
 APTUS,shareholding-xbrl,NSE's link for the 2026-09-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1739880_16102026034147_WEB.xml
-ARE&M,results-xbrl,NSE's link for the 2025-09-30 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1568082_07112025051952_WEB.xml
-ARE&M,results-xbrl,NSE's link for the 2025-09-30 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1568066_07112025051648_WEB.xml
 ARE&M,results-xbrl,NSE's link for the 2025-12-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1623638_11022026074422_WEB.xml
 ARE&M,results-xbrl,NSE's link for the 2025-12-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1623714_11022026084016_WEB.xml
 ARE&M,results-xbrl,NSE's link for the 2025-12-31 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1623636_11022026074301_WEB.xml
@@ -758,10 +748,8 @@ AZAD,shareholding-xbrl,NSE's link for the 2025-12-31 filing is outside its XBRL 
 AZAD,shareholding-xbrl,NSE's link for the 2026-03-31 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1652217_16042026040631_WEB.xml
 AZAD,shareholding-xbrl,NSE's link for the 2026-06-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1693098_15072026031607_WEB.xml
 AZAD,shareholding-xbrl,NSE's link for the 2026-09-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1737385_14102026110317_WEB.xml
-BAGMANE,results-xbrl,NSE lists no results-xbrl filing made public since 2025-11-07
-BAGMANE,shareholding-xbrl,NSE lists no shareholding-xbrl filing made public since 2025-11-07
-BAJAJ-AUTO,results-xbrl,NSE's link for the 2025-09-30 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1568214_07112025055902_WEB.xml
-BAJAJ-AUTO,results-xbrl,NSE's link for the 2025-09-30 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1568210_07112025055820_WEB.xml
+BAGMANE,results-xbrl,NSE lists no results-xbrl filing made public since 2025-11-08
+BAGMANE,shareholding-xbrl,NSE lists no shareholding-xbrl filing made public since 2025-11-08
 BAJAJ-AUTO,results-xbrl,NSE's link for the 2025-12-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1614922_30012026061338_WEB.xml
 BAJAJ-AUTO,results-xbrl,NSE's link for the 2025-12-31 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1614919_30012026061107_WEB.xml
 BAJAJ-AUTO,results-xbrl,NSE's link for the 2026-03-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1664225_06052026082335_WEB.xml
@@ -790,6 +778,11 @@ BAJAJFINSV,shareholding-xbrl,NSE's link for the 2025-12-31 filing is outside its
 BAJAJFINSV,shareholding-xbrl,NSE's link for the 2026-03-31 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1656229_21042026035645_WEB.xml
 BAJAJFINSV,shareholding-xbrl,NSE's link for the 2026-06-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1696170_18072026044042_WEB.xml
 BAJAJFINSV,shareholding-xbrl,NSE's link for the 2026-09-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1740318_16102026063210_WEB.xml
+BAJAJHFL,results-xbrl,NSE's link for the 2025-12-31 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NBFC_INDAS_1616283_02022026042628_WEB.xml
+BAJAJHFL,results-xbrl,NSE's link for the 2026-03-31 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NBFC_INDAS_1659619_27042026063236_WEB.xml
+BAJAJHFL,results-xbrl,NSE's link for the 2026-03-31 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NBFC_INDAS_1663390_04052026065555_WEB.xml
+BAJAJHFL,results-xbrl,NSE's link for the 2026-06-30 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NBFC_INDAS_1704571_29072026085508_WEB.xml
+BAJAJHFL,results-xbrl,NSE's link for the 2026-09-30 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NBFC_INDAS_1740315_16102026062936_WEB.xml
 BAJAJHFL,shareholding-xbrl,NSE's link for the 2025-12-31 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1605593_20012026041153_WEB.xml
 BAJAJHFL,shareholding-xbrl,NSE's link for the 2026-03-31 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1655150_20042026050627_WEB.xml
 BAJAJHFL,shareholding-xbrl,NSE's link for the 2026-06-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1695014_17072026022946_WEB.xml
@@ -1063,8 +1056,8 @@ BIOCON,shareholding-xbrl,NSE's link for the 2026-03-31 filing is outside its XBR
 BIOCON,shareholding-xbrl,NSE's link for the 2026-06-29 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1687298_01072026054704_WEB.xml
 BIOCON,shareholding-xbrl,NSE's link for the 2026-06-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1697926_21072026125942_WEB.xml
 BIOCON,shareholding-xbrl,NSE's link for the 2026-09-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1743438_21102026070347_WEB.xml
-BIRET,results-xbrl,NSE lists no results-xbrl filing made public since 2025-11-07
-BIRET,shareholding-xbrl,NSE lists no shareholding-xbrl filing made public since 2025-11-07
+BIRET,results-xbrl,NSE lists no results-xbrl filing made public since 2025-11-08
+BIRET,shareholding-xbrl,NSE lists no shareholding-xbrl filing made public since 2025-11-08
 BLS,results-xbrl,NSE's link for the 2025-09-30 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1571581_11112025073541_WEB.xml
 BLS,results-xbrl,NSE's link for the 2025-09-30 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1571835_11112025102055_WEB.xml
 BLS,results-xbrl,NSE's link for the 2025-12-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1620288_06022026053617_WEB.xml
@@ -1426,8 +1419,6 @@ CHOLAFIN,shareholding-xbrl,NSE's link for the 2025-12-31 filing is outside its X
 CHOLAFIN,shareholding-xbrl,NSE's link for the 2026-03-31 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1655588_20042026080837_WEB.xml
 CHOLAFIN,shareholding-xbrl,NSE's link for the 2026-06-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1697678_20072026113024_WEB.xml
 CHOLAFIN,shareholding-xbrl,NSE's link for the 2026-09-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1743515_21102026075706_WEB.xml
-CHOLAHLDNG,results-xbrl,NSE's link for the 2025-09-30 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NBFC_INDAS_1568338_07112025062804_WEB.xml
-CHOLAHLDNG,results-xbrl,NSE's link for the 2025-09-30 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NBFC_INDAS_1568310_07112025062251_WEB.xml
 CHOLAHLDNG,results-xbrl,NSE's link for the 2025-12-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NBFC_INDAS_1621540_09022026041043_WEB.xml
 CHOLAHLDNG,results-xbrl,NSE's link for the 2025-12-31 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NBFC_INDAS_1621536_09022026040922_WEB.xml
 CHOLAHLDNG,results-xbrl,NSE's link for the 2026-03-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NBFC_INDAS_1665046_08052026071754_WEB.xml
@@ -1511,7 +1502,9 @@ COALINDIA,results-xbrl,NSE's link for the 2026-03-31 standalone filing is outsid
 COALINDIA,results-xbrl,NSE's link for the 2026-06-30 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1702215_27072026055027_WEB.xml
 COALINDIA,results-xbrl,NSE's link for the 2026-06-30 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1702219_27072026055046_WEB.xml
 COALINDIA,results-xbrl,NSE's link for the 2026-09-30 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1749146_29102026062347_WEB.xml
+COALINDIA,results-xbrl,NSE's link for the 2026-09-30 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1764553_10122026012051_WEB.xml
 COALINDIA,results-xbrl,NSE's link for the 2026-09-30 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1749145_29102026062328_WEB.xml
+COALINDIA,results-xbrl,NSE's link for the 2026-09-30 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1764551_10122026011947_WEB.xml
 COALINDIA,shareholding-xbrl,NSE's link for the 2025-12-31 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1596533_08012026121812_WEB.xml
 COALINDIA,shareholding-xbrl,NSE's link for the 2026-03-31 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1648798_10042026043546_WEB.xml
 COALINDIA,shareholding-xbrl,NSE's link for the 2026-06-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1698873_21072026080407_WEB.xml
@@ -1792,6 +1785,16 @@ DATAPATTNS,shareholding-xbrl,NSE's link for the 2025-12-31 filing is outside its
 DATAPATTNS,shareholding-xbrl,NSE's link for the 2026-03-31 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1652314_16042026044652_WEB.xml
 DATAPATTNS,shareholding-xbrl,NSE's link for the 2026-06-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1694399_16072026053327_WEB.xml
 DATAPATTNS,shareholding-xbrl,NSE's link for the 2026-09-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1738068_14102026063149_WEB.xml
+DEEPAKFERT,results-xbrl,NSE's link for the 2025-12-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1614515_30012026041408_WEB.xml
+DEEPAKFERT,results-xbrl,NSE's link for the 2025-12-31 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1614500_30012026041300_WEB.xml
+DEEPAKFERT,results-xbrl,NSE's link for the 2026-03-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1675445_28052026093634_WEB.xml
+DEEPAKFERT,results-xbrl,NSE's link for the 2026-03-31 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1675443_28052026093540_WEB.xml
+DEEPAKFERT,results-xbrl,NSE's link for the 2026-06-30 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1704932_30072026015808_WEB.xml
+DEEPAKFERT,results-xbrl,NSE's link for the 2026-06-30 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1704929_30072026015729_WEB.xml
+DEEPAKFERT,results-xbrl,NSE's link for the 2026-09-30 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1758106_13112026110730_WEB.xml
+DEEPAKFERT,results-xbrl,NSE's link for the 2026-09-30 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1764476_09122026070659_WEB.xml
+DEEPAKFERT,results-xbrl,NSE's link for the 2026-09-30 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1758103_13112026110625_WEB.xml
+DEEPAKFERT,results-xbrl,NSE's link for the 2026-09-30 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1764474_09122026070629_WEB.xml
 DEEPAKFERT,shareholding-xbrl,NSE's link for the 2025-09-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1680832_11062026104309_WEB.xml
 DEEPAKFERT,shareholding-xbrl,NSE's link for the 2025-12-31 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1607245_21012026050742_WEB.xml
 DEEPAKFERT,shareholding-xbrl,NSE's link for the 2026-03-31 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1656460_21042026055059_WEB.xml
@@ -1812,8 +1815,6 @@ DEEPAKNTR,shareholding-xbrl,NSE's link for the 2025-12-31 filing is outside its 
 DEEPAKNTR,shareholding-xbrl,NSE's link for the 2026-03-31 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1649592_13042026124507_WEB.xml
 DEEPAKNTR,shareholding-xbrl,NSE's link for the 2026-06-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1697750_21072026110530_WEB.xml
 DEEPAKNTR,shareholding-xbrl,NSE's link for the 2026-09-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1739232_15102026061215_WEB.xml
-DELHIVERY,results-xbrl,NSE's link for the 2025-09-30 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1567570_07112025110547_WEB.xml
-DELHIVERY,results-xbrl,NSE's link for the 2025-09-30 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1567571_07112025110706_WEB.xml
 DELHIVERY,results-xbrl,NSE's link for the 2025-12-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1615707_31012026055524_WEB.xml
 DELHIVERY,results-xbrl,NSE's link for the 2025-12-31 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1615706_31012026055516_WEB.xml
 DELHIVERY,results-xbrl,NSE's link for the 2026-03-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1668428_16052026093316_WEB.xml
@@ -1840,8 +1841,6 @@ DEVYANI,shareholding-xbrl,NSE's link for the 2025-12-31 filing is outside its XB
 DEVYANI,shareholding-xbrl,NSE's link for the 2026-03-31 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1655329_20042026061333_WEB.xml
 DEVYANI,shareholding-xbrl,NSE's link for the 2026-06-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1698688_21072026064214_WEB.xml
 DEVYANI,shareholding-xbrl,NSE's link for the 2026-09-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1741588_19102026043645_WEB.xml
-DIVISLAB,results-xbrl,NSE's link for the 2025-09-30 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1568213_07112025055857_WEB.xml
-DIVISLAB,results-xbrl,NSE's link for the 2025-09-30 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1568202_07112025055645_WEB.xml
 DIVISLAB,results-xbrl,NSE's link for the 2025-12-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1623134_11022026021620_WEB.xml
 DIVISLAB,results-xbrl,NSE's link for the 2025-12-31 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1623133_11022026021612_WEB.xml
 DIVISLAB,results-xbrl,NSE's link for the 2026-03-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1672045_23052026061418_WEB.xml
@@ -1919,8 +1918,8 @@ DRREDDY,shareholding-xbrl,NSE's link for the 2025-12-31 filing is outside its XB
 DRREDDY,shareholding-xbrl,NSE's link for the 2026-03-31 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1698187_21072026033805_WEB.xml
 DRREDDY,shareholding-xbrl,NSE's link for the 2026-06-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1698407_21072026050510_WEB.xml
 DRREDDY,shareholding-xbrl,NSE's link for the 2026-09-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1742881_21102026034106_WEB.xml
-DUMMYHEG,results-xbrl,NSE lists no results-xbrl filing made public since 2025-11-07
-DUMMYHEG,shareholding-xbrl,NSE lists no shareholding-xbrl filing made public since 2025-11-07
+DUMMYHEG,results-xbrl,NSE lists no results-xbrl filing made public since 2025-11-08
+DUMMYHEG,shareholding-xbrl,NSE lists no shareholding-xbrl filing made public since 2025-11-08
 ECLERX,results-xbrl,NSE's link for the 2025-12-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1612157_28012026070225_WEB.xml
 ECLERX,results-xbrl,NSE's link for the 2025-12-31 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1612156_28012026070218_WEB.xml
 ECLERX,results-xbrl,NSE's link for the 2026-03-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1666669_13052026074620_WEB.xml
@@ -2025,8 +2024,8 @@ EMAMILTD,shareholding-xbrl,NSE's link for the 2025-12-31 filing is outside its X
 EMAMILTD,shareholding-xbrl,NSE's link for the 2026-03-31 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1654971_20042026035840_WEB.xml
 EMAMILTD,shareholding-xbrl,NSE's link for the 2026-06-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1695544_17072026055942_WEB.xml
 EMAMILTD,shareholding-xbrl,NSE's link for the 2026-09-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1737769_14102026041654_WEB.xml
-EMBASSY,results-xbrl,NSE lists no results-xbrl filing made public since 2025-11-07
-EMBASSY,shareholding-xbrl,NSE lists no shareholding-xbrl filing made public since 2025-11-07
+EMBASSY,results-xbrl,NSE lists no results-xbrl filing made public since 2025-11-08
+EMBASSY,shareholding-xbrl,NSE lists no shareholding-xbrl filing made public since 2025-11-08
 EMCURE,results-xbrl,NSE's link for the 2025-09-30 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1571105_11112025042805_WEB.xml
 EMCURE,results-xbrl,NSE's link for the 2025-09-30 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1571091_11112025042703_WEB.xml
 EMCURE,results-xbrl,NSE's link for the 2025-12-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1617872_04022026024609_WEB.xml
@@ -2225,8 +2224,6 @@ FLUOROCHEM,shareholding-xbrl,NSE's link for the 2025-12-31 filing is outside its
 FLUOROCHEM,shareholding-xbrl,NSE's link for the 2026-03-31 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1646478_07042026100259_WEB.xml
 FLUOROCHEM,shareholding-xbrl,NSE's link for the 2026-06-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1691380_13072026034028_WEB.xml
 FLUOROCHEM,shareholding-xbrl,NSE's link for the 2026-09-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1734845_09102026031625_WEB.xml
-FORCEMOT,results-xbrl,NSE's link for the 2025-09-30 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1568684_07112025093925_WEB.xml
-FORCEMOT,results-xbrl,NSE's link for the 2025-09-30 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1568683_07112025093904_WEB.xml
 FORCEMOT,results-xbrl,NSE's link for the 2025-12-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1618696_04022026114216_WEB.xml
 FORCEMOT,results-xbrl,NSE's link for the 2025-12-31 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1618695_04022026114118_WEB.xml
 FORCEMOT,results-xbrl,NSE's link for the 2026-03-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1661533_29042026083224_WEB.xml
@@ -2321,8 +2318,6 @@ GALLANTT,shareholding-xbrl,NSE's link for the 2025-12-31 filing is outside its X
 GALLANTT,shareholding-xbrl,NSE's link for the 2026-03-31 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1656636_21042026065120_WEB.xml
 GALLANTT,shareholding-xbrl,NSE's link for the 2026-06-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1697492_20072026073715_WEB.xml
 GALLANTT,shareholding-xbrl,NSE's link for the 2026-09-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1739147_15102026054243_WEB.xml
-GESHIP,results-xbrl,NSE's link for the 2025-09-30 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1568759_07112025114522_WEB.xml
-GESHIP,results-xbrl,NSE's link for the 2025-09-30 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1568758_07112025114451_WEB.xml
 GESHIP,results-xbrl,NSE's link for the 2025-12-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1613802_29012026083935_WEB.xml
 GESHIP,results-xbrl,NSE's link for the 2025-12-31 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1613800_29012026083906_WEB.xml
 GESHIP,results-xbrl,NSE's link for the 2026-03-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1667431_14052026102318_WEB.xml
@@ -2744,8 +2739,6 @@ HFCL,shareholding-xbrl,NSE's link for the 2025-12-31 filing is outside its XBRL 
 HFCL,shareholding-xbrl,NSE's link for the 2026-03-31 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1654467_19042026105442_WEB.xml
 HFCL,shareholding-xbrl,NSE's link for the 2026-06-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1693810_16072026113543_WEB.xml
 HFCL,shareholding-xbrl,NSE's link for the 2026-09-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1739523_16102026112900_WEB.xml
-HINDALCO,results-xbrl,NSE's link for the 2025-09-30 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1568016_07112025045244_WEB.xml
-HINDALCO,results-xbrl,NSE's link for the 2025-09-30 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1568012_07112025045158_WEB.xml
 HINDALCO,results-xbrl,NSE's link for the 2025-12-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1624300_12022026055111_WEB.xml
 HINDALCO,results-xbrl,NSE's link for the 2025-12-31 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1624297_12022026054911_WEB.xml
 HINDALCO,results-xbrl,NSE's link for the 2026-03-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1671563_22052026065202_WEB.xml
@@ -3253,8 +3246,6 @@ IRCON,shareholding-xbrl,NSE's link for the 2025-12-31 filing is outside its XBRL
 IRCON,shareholding-xbrl,NSE's link for the 2026-03-31 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1650021_13042026053913_WEB.xml
 IRCON,shareholding-xbrl,NSE's link for the 2026-06-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1689236_08072026032530_WEB.xml
 IRCON,shareholding-xbrl,NSE's link for the 2026-09-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1733881_07102026052257_WEB.xml
-IRCTC,results-xbrl,NSE's link for the 2025-03-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1568193_07112025055416_WEB.xml
-IRCTC,results-xbrl,NSE's link for the 2025-03-31 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1568189_07112025055350_WEB.xml
 IRCTC,results-xbrl,NSE's link for the 2025-09-30 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1572958_12112025090010_WEB.xml
 IRCTC,results-xbrl,NSE's link for the 2025-09-30 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1572955_12112025085939_WEB.xml
 IRCTC,results-xbrl,NSE's link for the 2025-12-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1624448_12022026065323_WEB.xml
@@ -3492,8 +3483,6 @@ JSL,shareholding-xbrl,NSE's link for the 2025-12-31 filing is outside its XBRL f
 JSL,shareholding-xbrl,NSE's link for the 2026-03-31 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1649966_13042026051224_WEB.xml
 JSL,shareholding-xbrl,NSE's link for the 2026-06-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1692838_15072026114533_WEB.xml
 JSL,shareholding-xbrl,NSE's link for the 2026-09-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1735365_10102026025011_WEB.xml
-JSWCEMENT,results-xbrl,NSE's link for the 2025-09-30 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1568694_07112025095100_WEB.xml
-JSWCEMENT,results-xbrl,NSE's link for the 2025-09-30 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1568693_07112025094842_WEB.xml
 JSWCEMENT,results-xbrl,NSE's link for the 2025-12-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1618653_04022026093906_WEB.xml
 JSWCEMENT,results-xbrl,NSE's link for the 2025-12-31 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1618656_04022026094106_WEB.xml
 JSWCEMENT,results-xbrl,NSE's link for the 2026-03-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1670727_21052026060516_WEB.xml
@@ -3619,8 +3608,6 @@ KAJARIACER,shareholding-xbrl,NSE's link for the 2025-12-31 filing is outside its
 KAJARIACER,shareholding-xbrl,NSE's link for the 2026-03-31 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1655972_21042026013859_WEB.xml
 KAJARIACER,shareholding-xbrl,NSE's link for the 2026-06-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1692431_14072026052918_WEB.xml
 KAJARIACER,shareholding-xbrl,NSE's link for the 2026-09-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1740928_17102026060209_WEB.xml
-KALYANKJIL,results-xbrl,NSE's link for the 2025-09-30 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1567850_07112025034846_WEB.xml
-KALYANKJIL,results-xbrl,NSE's link for the 2025-09-30 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1567849_07112025034830_WEB.xml
 KALYANKJIL,results-xbrl,NSE's link for the 2025-12-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1620075_06022026040558_WEB.xml
 KALYANKJIL,results-xbrl,NSE's link for the 2025-12-31 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1620073_06022026040531_WEB.xml
 KALYANKJIL,results-xbrl,NSE's link for the 2026-03-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1664855_08052026031620_WEB.xml
@@ -3697,8 +3684,6 @@ KFINTECH,shareholding-xbrl,NSE's link for the 2025-12-31 filing is outside its X
 KFINTECH,shareholding-xbrl,NSE's link for the 2026-03-31 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1655911_21042026125145_WEB.xml
 KFINTECH,shareholding-xbrl,NSE's link for the 2026-06-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1698390_21072026045844_WEB.xml
 KFINTECH,shareholding-xbrl,NSE's link for the 2026-09-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1743521_21102026075922_WEB.xml
-KIMS,results-xbrl,NSE's link for the 2025-09-30 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1567925_07112025042549_WEB.xml
-KIMS,results-xbrl,NSE's link for the 2025-09-30 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1567904_07112025041610_WEB.xml
 KIMS,results-xbrl,NSE's link for the 2025-12-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1620573_06022026072108_WEB.xml
 KIMS,results-xbrl,NSE's link for the 2025-12-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1620576_06022026072216_WEB.xml
 KIMS,results-xbrl,NSE's link for the 2025-12-31 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1620602_06022026073110_WEB.xml
@@ -4149,10 +4134,8 @@ MAZDOCK,shareholding-xbrl,NSE's link for the 2025-12-31 filing is outside its XB
 MAZDOCK,shareholding-xbrl,NSE's link for the 2026-03-31 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1655527_20042026072527_WEB.xml
 MAZDOCK,shareholding-xbrl,NSE's link for the 2026-06-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1696530_20072026123811_WEB.xml
 MAZDOCK,shareholding-xbrl,NSE's link for the 2026-09-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1740106_16102026050154_WEB.xml
-MCX,results-xbrl,NSE lists no results-xbrl filing made public since 2025-11-07
-MCX,shareholding-xbrl,NSE lists no shareholding-xbrl filing made public since 2025-11-07
-MEDANTA,results-xbrl,NSE's link for the 2025-09-30 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1568483_07112025072531_WEB.xml
-MEDANTA,results-xbrl,NSE's link for the 2025-09-30 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1568480_07112025072417_WEB.xml
+MCX,results-xbrl,NSE lists no results-xbrl filing made public since 2025-11-08
+MCX,shareholding-xbrl,NSE lists no shareholding-xbrl filing made public since 2025-11-08
 MEDANTA,results-xbrl,NSE's link for the 2025-12-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1618009_04022026040529_WEB.xml
 MEDANTA,results-xbrl,NSE's link for the 2025-12-31 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1618007_04022026040522_WEB.xml
 MEDANTA,results-xbrl,NSE's link for the 2026-03-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1667160_14052026061031_WEB.xml
@@ -4334,6 +4317,7 @@ MTARTECH,results-xbrl,NSE's link for the 2026-03-31 standalone filing is outside
 MTARTECH,results-xbrl,NSE's link for the 2026-06-30 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1704359_29072026063925_WEB.xml
 MTARTECH,results-xbrl,NSE's link for the 2026-06-30 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1704358_29072026063918_WEB.xml
 MTARTECH,results-xbrl,NSE's link for the 2026-09-30 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1749013_29102026052922_WEB.xml
+MTARTECH,results-xbrl,NSE's link for the 2026-09-30 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1765111_12122026041820_WEB.xml
 MTARTECH,shareholding-xbrl,NSE's link for the 2025-12-31 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1626961_17022026034715_WEB.xml
 MTARTECH,shareholding-xbrl,NSE's link for the 2026-03-31 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1649953_13042026050429_WEB.xml
 MTARTECH,shareholding-xbrl,NSE's link for the 2026-06-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1695497_17072026054400_WEB.xml
@@ -4380,8 +4364,6 @@ NATCOPHARM,shareholding-xbrl,NSE's link for the 2026-03-31 filing is outside its
 NATCOPHARM,shareholding-xbrl,NSE's link for the 2026-06-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1689944_09072026054425_WEB.xml
 NATCOPHARM,shareholding-xbrl,NSE's link for the 2026-09-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1740079_16102026045222_WEB.xml
 NATCOPHARM,shareholding-xbrl,NSE's link for the 2026-10-23 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1750875_01112026105327_WEB.xml
-NATIONALUM,results-xbrl,NSE's link for the 2025-09-30 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1568280_07112025061646_WEB.xml
-NATIONALUM,results-xbrl,NSE's link for the 2025-09-30 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1568275_07112025061456_WEB.xml
 NATIONALUM,results-xbrl,NSE's link for the 2025-12-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1614984_30012026063119_WEB.xml
 NATIONALUM,results-xbrl,NSE's link for the 2025-12-31 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1614982_30012026063112_WEB.xml
 NATIONALUM,results-xbrl,NSE's link for the 2026-03-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1662598_30042026082938_WEB.xml
@@ -4412,8 +4394,6 @@ NAUKRI,shareholding-xbrl,NSE's link for the 2025-12-31 filing is outside its XBR
 NAUKRI,shareholding-xbrl,NSE's link for the 2026-03-31 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1654599_20042026115924_WEB.xml
 NAUKRI,shareholding-xbrl,NSE's link for the 2026-06-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1697876_21072026123605_WEB.xml
 NAUKRI,shareholding-xbrl,NSE's link for the 2026-09-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1742520_21102026115715_WEB.xml
-NAVA,results-xbrl,NSE's link for the 2025-09-30 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1568235_07112025060403_WEB.xml
-NAVA,results-xbrl,NSE's link for the 2025-09-30 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1568238_07112025060428_WEB.xml
 NAVA,results-xbrl,NSE's link for the 2025-12-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1619361_05022026061814_WEB.xml
 NAVA,results-xbrl,NSE's link for the 2025-12-31 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1619365_05022026061914_WEB.xml
 NAVA,results-xbrl,NSE's link for the 2026-03-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1667923_15052026070237_WEB.xml
@@ -4488,8 +4468,6 @@ NETWEB,shareholding-xbrl,NSE's link for the 2025-12-31 filing is outside its XBR
 NETWEB,shareholding-xbrl,NSE's link for the 2026-03-31 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1648051_09042026042759_WEB.xml
 NETWEB,shareholding-xbrl,NSE's link for the 2026-06-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1695197_17072026040223_WEB.xml
 NETWEB,shareholding-xbrl,NSE's link for the 2026-09-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1740134_16102026051345_WEB.xml
-NEULANDLAB,results-xbrl,NSE's link for the 2025-09-30 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1568104_07112025052721_WEB.xml
-NEULANDLAB,results-xbrl,NSE's link for the 2025-09-30 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1568101_07112025052636_WEB.xml
 NEULANDLAB,results-xbrl,NSE's link for the 2025-12-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1621612_09022026045612_WEB.xml
 NEULANDLAB,results-xbrl,NSE's link for the 2025-12-31 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1621606_09022026045412_WEB.xml
 NEULANDLAB,results-xbrl,NSE's link for the 2026-03-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1666207_12052026085010_WEB.xml
@@ -4631,8 +4609,6 @@ NUVOCO,shareholding-xbrl,NSE's link for the 2025-12-31 filing is outside its XBR
 NUVOCO,shareholding-xbrl,NSE's link for the 2026-03-31 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1654533_20042026111919_WEB.xml
 NUVOCO,shareholding-xbrl,NSE's link for the 2026-06-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1694596_16072026071010_WEB.xml
 NUVOCO,shareholding-xbrl,NSE's link for the 2026-09-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1743115_21102026050451_WEB.xml
-NYKAA,results-xbrl,NSE's link for the 2025-09-30 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1568649_07112025090638_WEB.xml
-NYKAA,results-xbrl,NSE's link for the 2025-09-30 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1568722_07112025102108_WEB.xml
 NYKAA,results-xbrl,NSE's link for the 2025-12-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1619468_05022026070033_WEB.xml
 NYKAA,results-xbrl,NSE's link for the 2025-12-31 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1619466_05022026065947_WEB.xml
 NYKAA,results-xbrl,NSE's link for the 2026-03-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1670964_21052026084421_WEB.xml
@@ -4720,6 +4696,19 @@ OLECTRA,shareholding-xbrl,NSE's link for the 2025-12-31 filing is outside its XB
 OLECTRA,shareholding-xbrl,NSE's link for the 2026-03-31 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1652816_17042026105720_WEB.xml
 OLECTRA,shareholding-xbrl,NSE's link for the 2026-06-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1695518_17072026055130_WEB.xml
 OLECTRA,shareholding-xbrl,NSE's link for the 2026-09-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1739053_15102026050851_WEB.xml
+ONESOURCE,results-xbrl,NSE's link for the 2025-09-30 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1571398_11112025062453_WEB.xml
+ONESOURCE,results-xbrl,NSE's link for the 2025-09-30 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1571385_11112025062015_WEB.xml
+ONESOURCE,results-xbrl,NSE's link for the 2025-12-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1609646_23012026092818_WEB.xml
+ONESOURCE,results-xbrl,NSE's link for the 2025-12-31 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1609645_23012026092752_WEB.xml
+ONESOURCE,results-xbrl,NSE's link for the 2026-03-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1666609_13052026065418_WEB.xml
+ONESOURCE,results-xbrl,NSE's link for the 2026-03-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1666611_13052026065510_WEB.xml
+ONESOURCE,results-xbrl,NSE's link for the 2026-03-31 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1666607_13052026065244_WEB.xml
+ONESOURCE,results-xbrl,NSE's link for the 2026-06-30 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1701210_24072026072813_WEB.xml
+ONESOURCE,results-xbrl,NSE's link for the 2026-06-30 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1701209_24072026072806_WEB.xml
+ONESOURCE,results-xbrl,NSE's link for the 2026-09-30 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1746467_27102026122307_WEB.xml
+ONESOURCE,results-xbrl,NSE's link for the 2026-09-30 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1764246_08122026074146_WEB.xml
+ONESOURCE,results-xbrl,NSE's link for the 2026-09-30 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1746464_27102026122201_WEB.xml
+ONESOURCE,results-xbrl,NSE's link for the 2026-09-30 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1764245_08122026074127_WEB.xml
 ONESOURCE,shareholding-xbrl,NSE's link for the 2025-12-31 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1605870_20012026052826_WEB.xml
 ONESOURCE,shareholding-xbrl,NSE's link for the 2026-03-31 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1655101_20042026045414_WEB.xml
 ONESOURCE,shareholding-xbrl,NSE's link for the 2026-06-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1698877_21072026080714_WEB.xml
@@ -4818,8 +4807,6 @@ PERSISTENT,shareholding-xbrl,NSE's link for the 2026-03-31 filing is outside its
 PERSISTENT,shareholding-xbrl,NSE's link for the 2026-06-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1694885_17072026122044_WEB.xml
 PERSISTENT,shareholding-xbrl,NSE's link for the 2026-09-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1734591_08102026075708_WEB.xml
 PERSISTENT,shareholding-xbrl,NSE's link for the 2026-10-26 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1749301_29102026073600_WEB.xml
-PETRONET,results-xbrl,NSE's link for the 2025-09-30 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1568665_07112025092223_WEB.xml
-PETRONET,results-xbrl,NSE's link for the 2025-09-30 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1568662_07112025092011_WEB.xml
 PETRONET,results-xbrl,NSE's link for the 2025-12-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1624475_12022026070547_WEB.xml
 PETRONET,results-xbrl,NSE's link for the 2025-12-31 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1624472_12022026070329_WEB.xml
 PETRONET,results-xbrl,NSE's link for the 2026-03-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1663458_04052026092018_WEB.xml
@@ -4832,8 +4819,6 @@ PETRONET,shareholding-xbrl,NSE's link for the 2025-12-31 filing is outside its X
 PETRONET,shareholding-xbrl,NSE's link for the 2026-03-31 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1653088_17042026032025_WEB.xml
 PETRONET,shareholding-xbrl,NSE's link for the 2026-06-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1698790_21072026071958_WEB.xml
 PETRONET,shareholding-xbrl,NSE's link for the 2026-09-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1741295_19102026013005_WEB.xml
-PFC,results-xbrl,NSE's link for the 2025-09-30 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NBFC_INDAS_1568542_07112025075646_WEB.xml
-PFC,results-xbrl,NSE's link for the 2025-09-30 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NBFC_INDAS_1568636_07112025085800_WEB.xml
 PFC,results-xbrl,NSE's link for the 2025-09-30 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NBFC_INDAS_1584033_09122025105720_WEB.xml
 PFC,results-xbrl,NSE's link for the 2025-12-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NBFC_INDAS_1619283_05022026055526_WEB.xml
 PFC,results-xbrl,NSE's link for the 2025-12-31 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_NBFC_INDAS_1619277_05022026055508_WEB.xml
@@ -5146,8 +5131,6 @@ PWL,shareholding-xbrl,NSE's link for the 2025-12-31 filing is outside its XBRL f
 PWL,shareholding-xbrl,NSE's link for the 2026-03-31 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1654043_18042026024419_WEB.xml
 PWL,shareholding-xbrl,NSE's link for the 2026-06-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1699042_22072026113705_WEB.xml
 PWL,shareholding-xbrl,NSE's link for the 2026-09-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1742214_20102026123105_WEB.xml
-RADICO,results-xbrl,NSE's link for the 2025-09-30 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1567722_07112025014551_WEB.xml
-RADICO,results-xbrl,NSE's link for the 2025-09-30 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1567719_07112025014406_WEB.xml
 RADICO,results-xbrl,NSE's link for the 2025-12-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1608337_22012026050746_WEB.xml
 RADICO,results-xbrl,NSE's link for the 2025-12-31 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1608332_22012026050634_WEB.xml
 RADICO,results-xbrl,NSE's link for the 2026-03-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1664175_06052026071736_WEB.xml
@@ -5337,7 +5320,6 @@ RUBICON,results-xbrl,NSE's link for the 2026-09-30 consolidated filing is outsid
 RUBICON,results-xbrl,NSE's link for the 2026-09-30 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1753667_05112026052822_WEB.xml
 RUBICON,results-xbrl,NSE's link for the 2026-09-30 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1753585_05112026050735_WEB.xml
 RUBICON,results-xbrl,NSE's link for the 2026-09-30 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1753750_05112026054214_WEB.xml
-RUBICON,shareholding-xbrl,NSE's link for the 2025-10-15 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1567644_07112025121616_WEB.xml
 RUBICON,shareholding-xbrl,NSE's link for the 2025-12-31 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1606618_21012026120123_WEB.xml
 RUBICON,shareholding-xbrl,NSE's link for the 2026-03-31 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1655712_21042026104425_WEB.xml
 RUBICON,shareholding-xbrl,NSE's link for the 2026-06-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1696024_18072026021120_WEB.xml
@@ -5485,7 +5467,6 @@ SCHAEFFLER,shareholding-xbrl,NSE's link for the 2025-12-31 filing is outside its
 SCHAEFFLER,shareholding-xbrl,NSE's link for the 2026-03-31 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1655353_20042026062135_WEB.xml
 SCHAEFFLER,shareholding-xbrl,NSE's link for the 2026-06-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1691866_14072026100100_WEB.xml
 SCHAEFFLER,shareholding-xbrl,NSE's link for the 2026-09-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1743112_21102026050149_WEB.xml
-SCHNEIDER,results-xbrl,NSE's link for the 2025-09-30 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1567872_07112025040530_WEB.xml
 SCHNEIDER,results-xbrl,NSE's link for the 2025-12-31 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1624256_12022026053814_WEB.xml
 SCHNEIDER,results-xbrl,NSE's link for the 2026-03-31 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1675229_28052026072100_WEB.xml
 SCHNEIDER,results-xbrl,NSE's link for the 2026-06-30 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1714686_14082026055043_WEB.xml
@@ -5494,8 +5475,6 @@ SCHNEIDER,shareholding-xbrl,NSE's link for the 2025-12-31 filing is outside its 
 SCHNEIDER,shareholding-xbrl,NSE's link for the 2026-03-31 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1653720_17042026075819_WEB.xml
 SCHNEIDER,shareholding-xbrl,NSE's link for the 2026-06-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1695134_17072026033358_WEB.xml
 SCHNEIDER,shareholding-xbrl,NSE's link for the 2026-09-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1736806_13102026024522_WEB.xml
-SCI,results-xbrl,NSE's link for the 2025-09-30 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1568690_07112025094440_WEB.xml
-SCI,results-xbrl,NSE's link for the 2025-09-30 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1568687_07112025094241_WEB.xml
 SCI,results-xbrl,NSE's link for the 2025-12-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1620795_06022026094414_WEB.xml
 SCI,results-xbrl,NSE's link for the 2025-12-31 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1620794_06022026094314_WEB.xml
 SCI,results-xbrl,NSE's link for the 2026-03-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1665142_08052026091730_WEB.xml
@@ -5546,8 +5525,6 @@ SHRIRAMFIN,shareholding-xbrl,NSE's link for the 2026-03-31 filing is outside its
 SHRIRAMFIN,shareholding-xbrl,NSE's link for the 2026-04-08 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1647253_08042026025126_WEB.xml
 SHRIRAMFIN,shareholding-xbrl,NSE's link for the 2026-06-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1698341_21072026043906_WEB.xml
 SHRIRAMFIN,shareholding-xbrl,NSE's link for the 2026-09-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1742283_20102026034056_WEB.xml
-SHYAMMETL,results-xbrl,NSE's link for the 2025-09-30 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1568548_07112025080110_WEB.xml
-SHYAMMETL,results-xbrl,NSE's link for the 2025-09-30 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1568547_07112025080013_WEB.xml
 SHYAMMETL,results-xbrl,NSE's link for the 2025-12-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1609928_24012026051825_WEB.xml
 SHYAMMETL,results-xbrl,NSE's link for the 2025-12-31 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1609926_24012026051818_WEB.xml
 SHYAMMETL,results-xbrl,NSE's link for the 2026-03-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1665720_11052026083814_WEB.xml
@@ -5577,8 +5554,6 @@ SIEMENS,shareholding-xbrl,NSE's link for the 2025-12-31 filing is outside its XB
 SIEMENS,shareholding-xbrl,NSE's link for the 2026-03-31 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1655715_21042026105109_WEB.xml
 SIEMENS,shareholding-xbrl,NSE's link for the 2026-06-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1697998_21072026013957_WEB.xml
 SIEMENS,shareholding-xbrl,NSE's link for the 2026-09-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1743120_21102026050613_WEB.xml
-SIGNATURE,results-xbrl,NSE's link for the 2025-09-30 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1568619_07112025084148_WEB.xml
-SIGNATURE,results-xbrl,NSE's link for the 2025-09-30 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1568552_07112025080319_WEB.xml
 SIGNATURE,results-xbrl,NSE's link for the 2025-12-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1617590_03022026083215_WEB.xml
 SIGNATURE,results-xbrl,NSE's link for the 2025-12-31 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1617589_03022026083208_WEB.xml
 SIGNATURE,results-xbrl,NSE's link for the 2026-03-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1666830_13052026113439_WEB.xml
@@ -6182,8 +6157,6 @@ TMPV,shareholding-xbrl,NSE's link for the 2025-12-31 filing is outside its XBRL 
 TMPV,shareholding-xbrl,NSE's link for the 2026-03-31 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1655497_20042026071112_WEB.xml
 TMPV,shareholding-xbrl,NSE's link for the 2026-06-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1698814_21072026073405_WEB.xml
 TMPV,shareholding-xbrl,NSE's link for the 2026-09-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1742472_21102026112027_WEB.xml
-TORNTPHARM,results-xbrl,NSE's link for the 2025-09-30 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1568469_07112025071721_WEB.xml
-TORNTPHARM,results-xbrl,NSE's link for the 2025-09-30 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1568466_07112025071554_WEB.xml
 TORNTPHARM,results-xbrl,NSE's link for the 2025-12-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1625487_13022026065221_WEB.xml
 TORNTPHARM,results-xbrl,NSE's link for the 2025-12-31 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1625484_13022026065212_WEB.xml
 TORNTPHARM,results-xbrl,NSE's link for the 2026-03-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1671721_22052026083819_WEB.xml
@@ -6214,8 +6187,6 @@ TORNTPOWER,shareholding-xbrl,NSE's link for the 2025-12-31 filing is outside its
 TORNTPOWER,shareholding-xbrl,NSE's link for the 2026-03-31 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1697326_20072026063003_WEB.xml
 TORNTPOWER,shareholding-xbrl,NSE's link for the 2026-06-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1697887_21072026124035_WEB.xml
 TORNTPOWER,shareholding-xbrl,NSE's link for the 2026-09-30 filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/SHP_1743436_21102026070322_WEB.xml
-TRENT,results-xbrl,NSE's link for the 2025-09-30 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1568155_07112025053948_WEB.xml
-TRENT,results-xbrl,NSE's link for the 2025-09-30 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1568147_07112025053808_WEB.xml
 TRENT,results-xbrl,NSE's link for the 2025-12-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1618232_04022026054548_WEB.xml
 TRENT,results-xbrl,NSE's link for the 2025-12-31 standalone filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1618228_04022026054416_WEB.xml
 TRENT,results-xbrl,NSE's link for the 2026-03-31 consolidated filing is outside its XBRL folder: https://nsearchives.nseindia.in/corporate/xbrl/INTEGRATED_FILING_INDAS_1657412_22042026080159_WEB.xml
