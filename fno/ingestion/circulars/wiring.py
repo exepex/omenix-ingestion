@@ -1,6 +1,7 @@
 """Composition root of story A20b: NSE's and SEBI's feeds through a polite session, their freshness rules (NSE's
-session calendar), the O9 data store (the owner's Drive, receipts), the verified Drive cache for the circulars already
-listed, the receipts and open-problem committers and the #fno-desk alert sender."""
+session calendar), which files are kept (F&O-relevant, and SV1's surveillance lists), the O9 data store (the owner's
+Drive, receipts), the verified Drive cache for the circulars already listed, the receipts and open-problem committers
+and the #fno-desk alert sender."""
 
 from __future__ import annotations
 
@@ -13,7 +14,7 @@ from fno.ingestion.circulars.feeds import NseCircularApi, SebiCircularList
 from fno.ingestion.circulars.freshness import NewestAgeFreshness, PreviousSessionFreshness
 from fno.ingestion.circulars.job import CircularsJob
 from fno.ingestion.circulars.model import COLUMNS, NSE, SEBI
-from fno.ingestion.circulars.relevance import FnoRelevance
+from fno.ingestion.circulars.relevance import FnoRelevance, SurveillanceList
 from fno.ingestion.composition import build_alert_sender
 from fno.ingestion.storage.data_store import new_run_id
 from fno.ingestion.storage.data_wiring import DATA_AREA, build_data_store, build_drive_cache, build_receipt_committer
@@ -46,7 +47,8 @@ def build_circulars_job(env=os.environ) -> CircularsJob:
     session.headers["User-Agent"] = RESEARCH_USER_AGENT
     feeds = {NSE: NseCircularApi(session), SEBI: SebiCircularList(session)}
     freshness = {NSE: PreviousSessionFreshness(build_session_calendar()), SEBI: NewestAgeFreshness()}
-    capture = CircularCapture(feeds, freshness, FnoRelevance(), build_data_store(WRITER, new_run_id(), env))
+    store = build_data_store(WRITER, new_run_id(), env)
+    capture = CircularCapture(feeds, freshness, FnoRelevance(), store, also_keep=SurveillanceList())
     state_committer = GitManifestRecorder(REPOSITORY, ALERT_STATE_FOLDER, message=ALERT_STATE_MESSAGE,
                                           label="open problems")  # fmt: skip
     alerts = StepOutputAlerts(build_alert_sender(), env)  # the workflow's own line speaks only if this did not
