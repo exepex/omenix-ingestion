@@ -150,3 +150,4 @@ fetched_at,path,url,form,sha256,size_bytes
 2026-12-13T06:04:04.899190+05:30,stoxx/indices/dax-3m/2026/12/13/060404_h_3mdax.txt,https://www.stoxx.com/document/Indices/Current/HistoricalData/h_3mdax.txt,,fec05017fe244d810ec2493da14159d94a430097b65bb90aae65b83c16f6180a,1649
 2026-12-13T15:14:22.751637+05:30,stoxx/indices/dax-3m/2026/12/13/151422_h_3mdax.txt,https://www.stoxx.com/document/Indices/Current/HistoricalData/h_3mdax.txt,,fec05017fe244d810ec2493da14159d94a430097b65bb90aae65b83c16f6180a,1649
 2026-12-13T15:34:10.558300+05:30,stoxx/indices/dax-3m/2026/12/13/153410_h_3mdax.txt,https://www.stoxx.com/document/Indices/Current/HistoricalData/h_3mdax.txt,,fec05017fe244d810ec2493da14159d94a430097b65bb90aae65b83c16f6180a,1649
+2026-12-14T05:38:24.657965+05:30,stoxx/indices/dax-3m/2026/12/14/053824_h_3mdax.txt,https://www.stoxx.com/document/Indices/Current/HistoricalData/h_3mdax.txt,,fec05017fe244d810ec2493da14159d94a430097b65bb90aae65b83c16f6180a,1649
