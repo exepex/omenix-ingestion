@@ -178,3 +178,4 @@ fetched_at,path,url,form,sha256,size_bytes
 2026-12-15T22:19:36.867049+05:30,eia/petroleum/brent-spot-daily/2026/12/15/221936_RBRTED.htm,https://www.eia.gov/dnav/pet/hist/RBRTED.htm,,ce12b075db48e6d0d0cdc5d2a617cdc4e4055ce9c50294164ea19dcd01c01b17,454377
 2026-12-16T09:25:36.573956+05:30,eia/petroleum/brent-spot-daily/2026/12/16/092536_RBRTED.htm,https://www.eia.gov/dnav/pet/hist/RBRTED.htm,,ce12b075db48e6d0d0cdc5d2a617cdc4e4055ce9c50294164ea19dcd01c01b17,454377
 2026-12-16T15:20:32.890768+05:30,eia/petroleum/brent-spot-daily/2026/12/16/152032_RBRTED.htm,https://www.eia.gov/dnav/pet/hist/RBRTED.htm,,ce12b075db48e6d0d0cdc5d2a617cdc4e4055ce9c50294164ea19dcd01c01b17,454377
+2026-12-16T15:43:29.777878+05:30,eia/petroleum/brent-spot-daily/2026/12/16/154329_RBRTED.htm,https://www.eia.gov/dnav/pet/hist/RBRTED.htm,,ce12b075db48e6d0d0cdc5d2a617cdc4e4055ce9c50294164ea19dcd01c01b17,454377
