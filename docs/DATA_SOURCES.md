@@ -11,8 +11,8 @@ re-added only through an approved story with point-in-time rules.
 | F&O daily file, current UDiFF format | `nsearchives.nseindia.com/content/fo/` (`fno/ingestion/storage/raw_source.py`) | from 1 Jan 2024 | closing prices, OI, volumes per contract; no bid or ask |
 | F&O daily file, old format `foDDMONYYYYbhav.csv.zip` | `.../content/historical/DERIVATIVES/YYYY/MON/` | up to 5 Jul 2024 | reader proven identical to the new format on 128 overlap days (5,793,044 rows; `research/2026-10-12-legacy-format/`) |
 | Index closes `ind_close_all_DDMMYYYY.csv` (incl. India VIX) | `.../content/indices/` | 2017 on (2017-18 as warm-up only, story A10) | |
-| Capital-market file `BhavCopy_NSE_CM_0_0_0_YYYYMMDD_F_0000.csv.zip` (UDiFF) | `.../content/cm/` | archived from 1 Oct 2025 (story P6) | EQ and BE rows; delivery % and corporate actions alongside |
-| Security-wise delivery `sec_bhavdata_full_DDMMYYYY.csv` | `.../products/content/` | archived from 1 Oct 2025 (P6) | delivery % |
+| Capital-market file `BhavCopy_NSE_CM_0_0_0_YYYYMMDD_F_0000.csv.zip` (UDiFF) | `.../content/cm/` | archived from 1 Oct 2025 (story P6); every evening from SV1 (`equity-files.yml`, 20:56 and 07:56 IST) | EQ and BE rows; delivery % and corporate actions alongside; no workflow collected it from 24 Oct to SV1 (refilled by SV1's first dispatch) |
+| Security-wise delivery `sec_bhavdata_full_DDMMYYYY.csv` | `.../products/content/` | archived from 1 Oct 2025 (P6); every evening from SV1 (`equity-files.yml`) | delivery %; same gap and refill as the capital-market file |
 | Equity corporate actions (splits, bonuses, demergers, dividends) | `www.nseindia.com/api/corporates-corporateActions?index=equities&from_date=…&to_date=…` (JSON) | one copy per day fetched, from 13 Oct 2026 (P6) | ex-date and NSE's text; splits and bonuses adjust past prices |
 | Listed companies `EQUITY_L.csv`, Nifty 500 list `ind_nifty500list.csv` | `.../content/equities/`, `.../content/indices/` | one copy per day fetched, from 13 Oct 2026 (P6) | names and industries; replaced in place by NSE |
 | Symbol changes `symbolchange.csv` | `.../content/equities/` | one copy per day fetched, from 13 Oct 2026 (P6, judge 49) | joins a renamed stock's sessions to its new symbol (TATAMOTORS → TMPV); replaced in place by NSE |
@@ -42,7 +42,7 @@ never does.
 
 | Data | Source (code) | Coverage | Notes |
 |---|---|---|---|
-| NSE circulars | `www.nseindia.com/api/circulars?fromDate=…&toDate=…` (JSON; `fno/ingestion/circulars/feeds.py`) | every circular NSE lists for yesterday and today, hourly 08:00-22:00 IST, from the first run (A20b, `circulars.yml`) | listed with our first-seen time in Drive `data/circulars/list/`; NSE lists a circular once per department, merged into one row; the file of each F&O one (department "Futures & Options" or F&O words in the subject) in `data/circulars/files/nse/` |
+| NSE circulars | `www.nseindia.com/api/circulars?fromDate=…&toDate=…` (JSON; `fno/ingestion/circulars/feeds.py`) | every circular NSE lists for yesterday and today, hourly 08:00-22:00 IST, from the first run (A20b, `circulars.yml`) | listed with our first-seen time in Drive `data/circulars/list/`; NSE lists a circular once per department, merged into one row; the file of each F&O one (department "Futures & Options" or F&O words in the subject) and, from SV1, of each surveillance list (department "Surveillance & Investigation" with "surveillance measure" or "price band" in the subject: ASM, ST-ASM, LT-ASM, ESM, GSM, price-band changes; `fno_relevant` stays `no`) in `data/circulars/files/nse/` |
 | SEBI circulars | `www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&ssid=7&smid=0` (HTML) | its latest 25 circulars, hourly (A20b) | same table; the page of each F&O one (derivative, margin, lot size, position limit... in the title) in `data/circulars/files/sebi/`; a page with nothing seen before alerts as a possible gap |
 
 ## Politeness
