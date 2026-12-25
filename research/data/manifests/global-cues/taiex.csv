@@ -187,3 +187,4 @@ fetched_at,path,url,form,sha256,size_bytes
 2026-12-24T08:08:37.632969+05:30,twse/indices/taiex-month/2026/12/24/080837_taiex-month.json,https://openapi.twse.com.tw/v1/indicesReport/MI_5MINS_HIST,,5710da8d39521ba2cc64e6248b14c50f591ec1045b1cc91adfd249f087467beb,2093
 2026-12-24T08:48:36.279567+05:30,twse/indices/taiex-month/2026/12/24/084836_taiex-month.json,https://openapi.twse.com.tw/v1/indicesReport/MI_5MINS_HIST,,5710da8d39521ba2cc64e6248b14c50f591ec1045b1cc91adfd249f087467beb,2093
 2026-12-24T21:29:06.869099+05:30,twse/indices/taiex-month/2026/12/24/212906_taiex-month.json,https://openapi.twse.com.tw/v1/indicesReport/MI_5MINS_HIST,,5710da8d39521ba2cc64e6248b14c50f591ec1045b1cc91adfd249f087467beb,2093
+2026-12-25T08:05:36.606277+05:30,twse/indices/taiex-month/2026/12/25/080536_taiex-month.json,https://openapi.twse.com.tw/v1/indicesReport/MI_5MINS_HIST,,0dcd1c855e4787400613d21bad0ee3260c7c1f05b1dd4df4bd415dee47034a5b,2216
